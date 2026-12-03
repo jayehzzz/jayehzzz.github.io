@@ -23,14 +23,19 @@
 
   <h2>What data is accessed</h2>
   <p>With the account owner's explicit consent at sign-in, the application requests these
-     Google API scopes:</p>
+     Google API scopes (the complete list the consent screen shows):</p>
   <ul>
-    <li><code>calendar.list.readonly</code> — list calendars</li>
-    <li><code>calendar.events</code> — read and manage calendar events</li>
+    <li><code>gmail.readonly</code> — read Gmail messages</li>
+    <li><code>gmail.send</code> — send Gmail messages</li>
+    <li><code>gmail.modify</code> — modify Gmail messages and labels</li>
+    <li><code>calendar</code> — read and manage calendars and events</li>
     <li><code>drive</code> — read, create and manage files in Google Drive</li>
-    <li><code>gmail.modify</code> — read and modify Gmail messages (labels, not deletion)</li>
-    <li><code>tasks</code> — read and manage Google Tasks</li>
+    <li><code>contacts.readonly</code> — read Google Contacts</li>
+    <li><code>spreadsheets</code> — read and edit Google Sheets</li>
+    <li><code>documents</code> — read and edit Google Docs</li>
   </ul>
+  <p>No other scopes are requested. Google Tasks is <em>not</em> accessed by this
+     application.</p>
 
   <h2>How data is used and stored</h2>
   <p>Data retrieved from Google is used only to run the account owner's own personal
